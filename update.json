@@ -1,0 +1,5 @@
+{
+  "version": "2026.12.21-943",
+  "url": "https://teecee1313.github.io/insight-updates/",
+  "notes": "Safety update. A saved EODData key is now only ever sent to EODData itself: an old backup route that could pass it to another service is gone. With a personal access code, your bot rules stay on your own device and the practice bot picks with them there. “Connect your broker” now says so plainly when it is not available."
+}
